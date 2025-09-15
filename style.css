@@ -1,0 +1,10 @@
+body { font-family: Arial; text-align:center; background:#f9f9f9; }
+table { border-collapse: collapse; width: 80%; margin: 20px auto; }
+th, td { border: 1px solid #ddd; padding: 10px; text-align: center; }
+th { background: #2196f3; color: white; }
+a.delete { color: red; text-decoration: none; }
+a.edit { color: green; text-decoration: none; }
+.form-box { margin: 20px; }
+input, button { padding: 8px; margin: 5px; }
+button { background:#4CAF50; color:white; border:none; cursor:pointer; }
+button:hover { background:#45a049; }
